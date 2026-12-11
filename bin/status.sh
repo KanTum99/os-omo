@@ -148,8 +148,8 @@ interactive_menu() {
   trap 'ui_cursor_show; printf "\033[?25h\n"' EXIT INT TERM
   ui_cursor_hide
   printf '\033[2J\033[H'
-  collect
   while true; do
+    collect
     printf '\033[H'
     render_header
     render_system
