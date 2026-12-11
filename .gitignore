@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local runtime
+*.log
+/tmp/
+
+# Local install artifacts
+.local/
