@@ -1,20 +1,4 @@
-# os-omo
 
-Minimal terminal control center for Linux / Ubuntu proot-distro environments.  
-Visual direction: clean Vercel-inspired TUI (neutral, precise, blue focus).
-
-[![Open in GitHub Codespaces](https://img.shields.io/badge/Open%20in%20GitHub%20Codespaces-8C1548?style=for-the-badge&logo=githubcodespaces&logoColor=white)](https://codespaces.new/github.com/KanTum99/os-omo)
-
----
-
-## About Me
-
-- 🧑‍💻 Building minimal terminal tools for Linux proot-distro environments
-- 🎓 Continuing research in terminal UX and developer productivity
-- 🔭 Focus on clean, Vercel-inspired TUI design and modular shell architecture
-- 📫 Contact: GitHub | Email
-
----
 
 ## Tech Stack & Tools
 
