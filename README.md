@@ -48,6 +48,14 @@
 
 ---
 
+## Photos
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KanTum99/os-omo/main/Screenshot_20261211_070304_com.termux.jpg" alt="os-omo Terminal Screenshot" width="400"/>
+</p>
+
+---
+
 ## Install
 
 ### From a local clone
