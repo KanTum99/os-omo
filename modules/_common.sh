@@ -15,7 +15,7 @@ menu_desc=(
   "process guard · health check"
   "analyzer · cleaner (reclaim)"
   "inspector · port check · api check"
-  "diagnostics · model · provider"
+  "omo status · diagnostics"
 )
 
 menu_scripts=(
@@ -23,5 +23,5 @@ menu_scripts=(
   "services/process-guard.sh"
   "storage/menu.sh"
   "network/port-check.sh"
-  "ai/diagnostics.sh"
+  "ai/menu.sh"
 )

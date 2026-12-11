@@ -52,7 +52,14 @@ run_round() {
   # Round 1: static/syntax
   run_check "syntax:bin/status.sh" bash -n bin/status.sh
   run_check "syntax:bin/os-omo" bash -n bin/os-omo
-  run_check "syntax:modules" bash -n modules/_lib.sh modules/_ui.sh modules/_common.sh modules/ai/diagnostics.sh modules/network/port-check.sh modules/services/process-guard.sh modules/storage/analyzer.sh modules/storage/cleaner.sh modules/storage/menu.sh modules/system/monitor.sh
+  # syntax check all shell scripts under modules/
+  mod_files=()
+  while IFS= read -r f; do mod_files+=("$f"); done < <(find modules -type f -name '*.sh' | sort)
+  if [ "${#mod_files[@]}" -gt 0 ]; then
+    run_check "syntax:modules" bash -n "${mod_files[@]}"
+  else
+    bad "syntax:modules (no module files found)"
+  fi
   run_check "syntax:installers" bash -n install.sh uninstall.sh update.sh
 
   # menu mapping
