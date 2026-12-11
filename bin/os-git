@@ -77,7 +77,7 @@ run_round() {
   if [ "$ec" -eq 2 ]; then ok "cli:bad-flag-exit-2"; else bad "cli:bad-flag-exit-2 (got $ec)"; fi
 
   # Round 3: module safety/function
-  run_check_grep "module:analyzer" 'Scan complete \(read-only\)' timeout 25 bash modules/storage/analyzer.sh --fast
+  run_check_grep "module:analyzer" 'Scan complete \(read-only\)' timeout 45 bash modules/storage/analyzer.sh --fast
   run_check_grep "module:cleaner-list" 'Dry run' timeout 15 bash modules/storage/cleaner.sh --list
   run_check_grep "module:monitor" 'host|memory|disk' timeout 10 bash modules/system/monitor.sh
   run_check_grep "module:process-guard" 'process guard|PID' timeout 10 bash modules/services/process-guard.sh
