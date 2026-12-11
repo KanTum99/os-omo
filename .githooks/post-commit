@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -u
+# Auto-run os-git after commit. Pushes only when tests pass and upstream exists.
+BASE=$(git rev-parse --show-toplevel 2>/dev/null) || exit 0
+cd "$BASE" || exit 0
+if [ -x "$BASE/bin/os-git" ]; then
+  echo "[post-commit] running os-git auto-push..."
+  bash "$BASE/bin/os-git" auto-push || {
+    echo "[post-commit] os-git reported failure (push skipped or tests failed)."
+    exit 0
+  }
+fi
+exit 0
