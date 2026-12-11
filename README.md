@@ -3,7 +3,7 @@
 Minimal terminal control center for Linux / Ubuntu proot-distro environments.  
 Visual direction: clean Vercel-inspired TUI (neutral, precise, blue focus).
 
-[![Open in GitHub Codespaces](https://img.shields.io/badge/Open%20in%20GitHub%20Codespaces-8C1548?style=for-the-badge&logo=githubcodespaces&logoColor=white)](https://codespaces.new/github.com/OWNER/os-omo)
+[![Open in GitHub Codespaces](https://img.shields.io/badge/Open%20in%20GitHub%20Codespaces-8C1548?style=for-the-badge&logo=githubcodespaces&logoColor=white)](https://codespaces.new/github.com/KanTum99/os-omo)
 
 ---
 
@@ -44,7 +44,7 @@ Visual direction: clean Vercel-inspired TUI (neutral, precise, blue focus).
 
 | Project | Description | Link |
 |---------|-------------|------|
-| **os-omo** | Minimal terminal control center for Linux / Ubuntu proot-distro environments with Vercel-inspired TUI | [GitHub](https://github.com/OWNER/os-omo) |
+| **os-omo** | Minimal terminal control center for Linux / Ubuntu proot-distro environments with Vercel-inspired TUI | [GitHub](https://github.com/KanTum99/os-omo) |
 
 ---
 
@@ -54,11 +54,11 @@ Visual direction: clean Vercel-inspired TUI (neutral, precise, blue focus).
 
 ### GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=OWNER&show_icons=true&theme=dark&hide_border=true&count_private=true&bg_color=111111&title_color=ff0000&text_color=c9c8cd&icon_color=ff7cc0)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KanTum99&show_icons=true&theme=dark&hide_border=true&count_private=true&bg_color=111111&title_color=ff0000&text_color=c9c8cd&icon_color=ff7cc0)
 
 ### Top Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=OWNER&layout=compact&theme=dark&hide_border=true&bg_color=111111&title_color=ff0000&text_color=c9c8cd&lang_color=4c96bc)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=KanTum99&layout=compact&theme=dark&hide_border=true&bg_color=111111&title_color=ff0000&text_color=c9c8cd&lang_color=4c96bc)
 
 </div>
 
@@ -67,8 +67,8 @@ Visual direction: clean Vercel-inspired TUI (neutral, precise, blue focus).
 ## Photos
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OWNER/os-omo/main/Screenshot_20261211_070304_com.termux.jpg" alt="os-omo Terminal Screenshot 1" width="400"/>
-  <img src="https://raw.githubusercontent.com/OWNER/os-omo/main/Screenshot_20261211_070427_com.termux.jpg" alt="os-omo Terminal Screenshot 2" width="400"/>
+  <img src="https://raw.githubusercontent.com/KanTum99/os-omo/main/Screenshot_20261211_070304_com.termux.jpg" alt="os-omo Terminal Screenshot 1" width="400"/>
+  <img src="https://raw.githubusercontent.com/KanTum99/os-omo/main/Screenshot_20261211_070427_com.termux.jpg" alt="os-omo Terminal Screenshot 2" width="400"/>
 </p>
 
 ---
@@ -78,7 +78,7 @@ Visual direction: clean Vercel-inspired TUI (neutral, precise, blue focus).
 ### From a local clone
 
 ```bash
-git clone https://github.com/<OWNER>/os-omo.git
+git clone https://github.com/KanTum99/os-omo.git
 cd os-omo
 bash install.sh
 ```
@@ -86,7 +86,7 @@ bash install.sh
 ### One-liner (after publishing to GitHub)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<OWNER>/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/KanTum99/main/install.sh | bash
 ```
 
 After install, the installer launches `os-omo` automatically (interactive terminals).
